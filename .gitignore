@@ -1,0 +1,8 @@
+node_modules/
+backend/data/*.sqlite
+backend/data/*.sqlite-journal
+backend/data/*.sqlite-wal
+backend/data/*.sqlite-shm
+backend/.env
+frontend/dist/
+.DS_Store
